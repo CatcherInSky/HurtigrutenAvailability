@@ -2,6 +2,13 @@
 
 自动监控 Hurtigruten 游轮从斯沃尔韦尔(SVJ)到特罗姆瑟(TOS)的船票可用性。
 
+## 快速开始 Get Started
+
+```bash
+  python3 -m venv venv && source venv/bin/activate && pip install -r requirements.txt
+  source venv/bin/activate && python hurtigruten_monitor.py
+```
+
 ## 功能特性
 
 - 🔍 同时监控甲板空间（deckspace）和船舱（cabin）两种类型
@@ -193,6 +200,3 @@ pip install win10toast
 ## 许可证
 
 MIT License
-
- python3 -m venv venv && source venv/bin/activate && pip install -r requirements.txt
- source venv/bin/activate && python hurtigruten_monitor.py
